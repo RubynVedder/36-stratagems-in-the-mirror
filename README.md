@@ -29,3 +29,8 @@ This is an analytical and didactic framework. It does not reconstruct historical
 of the stratagems and makes no claim to empirically demonstrated superiority.
 
 All rights reserved.
+
+---
+
+Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.  
+Ideas, concepts and implementations in collaboration with Richel Vedder.
