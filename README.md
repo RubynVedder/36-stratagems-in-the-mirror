@@ -7,6 +7,10 @@ This repository contains the complete, bilingual editions of *The 36 Stratagems 
 The work extends traditional Eastern strategy by introducing the mirror-image Yin perspective, a structured
 analysis checklist based on six core Yin operations, and dynamic feedback loop modeling.
 
+## Video
+
+▶️ Demo (DE/EN, 3:44): https://youtu.be/dxbv2mlqMKk
+
 ## Available Editions
 
 | Language | File | Pages |
