@@ -36,5 +36,4 @@ All rights reserved.
 
 ---
 
-Ideen, Konzeptionen und Umsetzungen in Zusammenarbeit mit Richel Vedder.  
 Ideas, concepts and implementations in collaboration with Richel Vedder.
