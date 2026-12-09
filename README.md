@@ -9,7 +9,7 @@ analysis checklist based on six core Yin operations, and dynamic feedback loop m
 
 ## Video
 
-▶️ Demo (DE/EN, 3:44): https://youtu.be/dxbv2mlqMKk
+▶️ Video (DE/EN, 3:44): https://youtu.be/dxbv2mlqMKk
 
 ## Available Editions
 
