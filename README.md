@@ -16,7 +16,7 @@ analysis checklist based on six core Yin operations, and dynamic feedback loop m
 | Language | File | Pages |
 |---|---|---|
 | German | [Die_36_Strategeme_im_Spiegel_v3_mit_Matrix.pdf](Die_36_Strategeme_im_Spiegel_v3_mit_Matrix.pdf) | 18 |
-| English | [The_36_Stratagems_in_the_Mirror_v3_EN_revised_clean.pdf](The_36_Stratagems_in_the_Mirror_v3_EN_revised_clean.pdf) | 16 |
+| English | [The_36_Stratagems_in_the_Mirror_v3_EN_revised_clean.pdf](The_36_Stratagems_in_the_Mirror_v3_EN_revised_clean.pdf) | 28 |
 
 A child-friendly edition for readers aged about twelve (German and English) is available in its own
 repository: **[36-stratagems-simply-explained](https://github.com/RubynVedder/36-stratagems-simply-explained)**.
